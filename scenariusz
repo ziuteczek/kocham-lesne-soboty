@@ -4,9 +4,13 @@ niektóre przedmioty łaczyć ze sobą, np. kij można połączyć z paroma prze
 Poziomy: do poziomu potrzeba 20xp i dodaje to graczowi +5maks hp i +1 ataku oraz leczy go do pełna
 Gracz zaczyna z pustym plecakiem, pozmiomem 1 i ma 25hp i 3 ataku
 
+Piwnica:
 
 1. Budzisz się w starej piwnicy
 2.Możesz porozmawiać ze szczurem (szczur daje dostep do questa i opcjonalny samouczek patrz 1.1) albo wyjsc z piwnicy po schodach do przedsionka
+
+Parter:
+
 3.W przedsionku mozesz probować zapalić światło (70% powodzenia) albo isc po ciemku (-5hp przez wpadanie na przedmioty)
 4.Po wyjsciu z przedsionka jesteś w głównmy holu dużego starego domu, na zewnątrz jest już ciemno. Możesz isc do góry po schodach albo do salonu (w salonie spotykasz
 wiecej szczurów ale sa to wściekłe szczury, możesz z nimi walczyć i pozyskac z nich przedmioty (gracz na start ma 25hp i 3 ataku oraz lv 1).
@@ -16,22 +20,38 @@ graczowi rosnie hp o 5 i atak o 1), dają one zęby szczura ze wścieklizną i m
 Jeżeli uciekniemy to wracamy na dół i mozemy zbierać przedmioty i levelować postać aby móc walczyć z czarodziejem. (czarodziej ma 50pkt życia i atakuje za 10 kulą ognia),
 czarodzieja można przekonać do przepuszczenia nas jeżeli na dole wybijemy wszystkie szczury z wścieklizną i nie pomożemy szczurowi z początku rozgrywki (podzial na frakcje, gryzonie i płazy)
 
+pierwsze piętro:
 
+7. jesteś na środku korytarza przed schodami, masz 4 ścieżki cofnąć się, isc do łazienki (7.1), iść do pokoju gościnnego(7.2) albo wyjść na balkon gdzie są schody
+na 2 piętro 
+8. Schody na drugie piętro, schody są nie chronione ale brakuje paru stopni (3), możesz spróbować przeskoczyć dziury ale upadek nie skończy się dla
+ciebie dobrze(0 stopni-100% niepowodzenia i śmierć gracza, 1 stopień -25% powodzenia, 2 stopnie -50%, 3 stopnie 100% powodzenia bo zwyczajnie możesz przejść).
 
 
 
 1.1 Szczur Mędrzec ze startu gry oferuje ci kij oraz przejscie samouczka (Filip ogarnie bo tam musi byc dialog do przzeklikania), szczur daje ci questa na wybicie wszystkich
 szczurów z salonu, bo dopadła je wścieklizna, po wybiciu szczurów mozesz wrócic do tego szczura aby odebrać 12xp i kij (kij sam daje +2ataku a jezli połączymy go w 
-ekwipunku z zebami wsciekłego szczura to kij zamienia się w pałke nabitą zębami i daje +3 ataku i ma 20% szans na zatrucie przeciwnika zatrucie patrz efekty*)
+ekwipunku z zebami wsciekłego szczura to kij zamienia się w pałke nabitą zębami i daje +3 ataku i ma 20% szans na zatrucie przeciwnika zatrucie patrz efekty*).
+Szczur mędrzec musi wytlumaczyć ci co sie tu dzieje (Filip to twoja działka i się w tej sprawie konsultujmy)
 
 6.1 Po zbiciu czarodzieja poniżej 30hp, stwierdza on że nie warta jest dla niego dalsza walka i przepuszcza nas a sam przemieszcza sie do salonu gdzie możemy z nim walczyć.
 
 6.2 Rozmowa z czarodziejem: Czarodziej gada jakieś niezrozumiałem słowa bez sensu (Filip wymyśl coś związanego z płazami) i cieszy sie jak widzi ze nie rozmawialismy z
 szczurem mędrcem i wybiliśmy szczury z salonu, przez co sam daje nam 20xp i przepuszcza nas do nastepnej lokacji a on sam udaje się do salonu. W piwnicy już nie ma szczura mędrca.
 
+7.1 łazienka: jest tu ropuszy wojownik, możesz z nim zawalczyć (sam cie nie zaatakuje) (ma on 30hp i halabardę która zadaje 12 obrażeń, po pokonaniu daje 15xp), możesz
+tutaj spuścić wodę w toalecie
+albo nabrać wody do pojemnika z kranu(jeżeli masz pojemnik). Po spuszczeniu wody słyszysz dziwne odgłosy w piwnicy.
+
+7.2 Pokój gościnny: wchodzisz do pokoju i czujesz na sobie spojrzenia z każdej strony, To SZCZURY! nie atakują cię, czekają na rozkaz wielkiego szczura siedzącego na środku pokoju
+to Szczurzy generał, jest 5 razy wiekszy niz normalny szczur a jego ataki nakładają śmiertelną truciznę (*śmiertelna trucizna), Szczurzy generał(150pkt zdrowia, 2 obrażeń i 40% na nałożenie śmiertelnej trucizny
+, po pokonaniu daje 50xp, wypluwa deske i butelkę oraz sprawia że atakuja cię elitarne wściekłe szczury w liczbie 3, (elitarne wściekłe szczury mają 20pkt zdrowia 1 ataku i 100% na nałożenie śmiertelnej trucizny)).
+Możesz zaatakować generała i jego podwładnych
+
+
 
 efekty*
 
 trucizna- zadaje 2 obrażeń co runde aż do końca walki, nie stackuje się
-
+śmiertelna trucizna- zadaje 5 obrażeń co runde aż do końca walki, nie stackuje się
 
