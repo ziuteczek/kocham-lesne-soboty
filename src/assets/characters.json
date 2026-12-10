@@ -1,7 +1,9 @@
 {
 	"character1": {
 		"name": "Character 1",
-        "health": 100,
-        "attack": 10
+		"health": 100,
+		"attack": 10,
+		"fightable": true,
+		"talkable": true
 	}
 }

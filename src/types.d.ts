@@ -2,7 +2,7 @@ type actionType = "walk" | "fight" | "talk";
 
 interface InputSelectGo {
 	type: "GO";
-	locale: keyof typeof mapData;
+	locale: string;
 }
 
 type InputSelect = InputSelectGo;
@@ -11,11 +11,13 @@ type Character = {
 	name: string;
 	health: number;
 	attack: number;
+	fightable: boolean;
+	talkable: boolean;
 };
 type Locale = {
 	name: string;
 	paths: string[];
-	characters: Character[];
+	characters: Character["name"][];
 };
 
 interface actionRecordWalk {

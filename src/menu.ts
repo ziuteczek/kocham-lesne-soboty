@@ -9,7 +9,7 @@ export type menuData =
 			path: string;
 			data: GameData;
 	  };
-import mapData from "./assets/map.json" with { type: "json" };
+import { mapData } from "./assets.data.js";
 
 const START_LOCALE_NAME = "test1";
 
