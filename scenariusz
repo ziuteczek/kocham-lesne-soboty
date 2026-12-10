@@ -11,7 +11,8 @@ Piwnica:
 
 Parter:
 
-3.W przedsionku mozesz probować zapalić światło (70% powodzenia) albo isc po ciemku (-5hp przez wpadanie na przedmioty)
+3.W przedsionku mozesz probować zapalić światło(70% powodzenia) (co sprawia że zauważasz tam deskę możesz ją zabrać lub nie, deskę zauważysz tylko wtedy gdy nie bedzie ona na schodach na drugie piętro)
+albo isc po ciemku (przez co nie znajdujesz deski), możesz jeszcze spróbować otworzyć frontowe drzwi(drzwi są zamknięte, potrzeba klucza aby się wydostać).
 4.Po wyjsciu z przedsionka jesteś w głównmy holu dużego starego domu, na zewnątrz jest już ciemno. Możesz isc do góry po schodach albo do salonu (w salonie spotykasz
 wiecej szczurów ale sa to wściekłe szczury, możesz z nimi walczyć i pozyskac z nich przedmioty (gracz na start ma 25hp i 3 ataku oraz lv 1).
 5.Bojowe szczury* w salonie maja 5hp i 2ataku ale mogą cię zatruc (20% szans) i jest ich w salonie 3 sztuki(szczury daja po 4xp a do poziomu potrzeba 20xp, co poziom
@@ -27,7 +28,12 @@ na 2 piętro
 8. Schody na drugie piętro, schody są nie chronione ale brakuje paru stopni (3), możesz spróbować przeskoczyć dziury ale upadek nie skończy się dla
 ciebie dobrze(0 stopni-100% niepowodzenia i śmierć gracza, 1 stopień -25% powodzenia, 2 stopnie -50%, 3 stopnie 100% powodzenia bo zwyczajnie możesz przejść) Jak zdobyć deski
 -> 8.1.
+9. Gdy masz wszystkie deski, wkładasz je w miejsca gdzie brakuje stopni i przechodzisz na 2 piętro
 
+drugie piętro:
+
+10. Idziesz po schodach na drugie piętro, wchodzisz przez stare drewniane drzwi na strych, widzisz tam Sokoła* który spogląda do wnętrza domu przez dziurę w dachu, 
+możesz podjąć się walki z Sokołem* aby mieć możliwość zwiedzenia strychu.
 
 
 
@@ -41,7 +47,7 @@ Szczur mędrzec musi wytlumaczyć ci co sie tu dzieje (Filip to twoja działka i
 6.2 Rozmowa z czarodziejem: Czarodziej gada jakieś niezrozumiałem słowa bez sensu (Filip wymyśl coś związanego z płazami) i cieszy sie jak widzi ze nie rozmawialismy z
 szczurem mędrcem i wybiliśmy szczury z salonu, przez co sam daje nam 20xp i przepuszcza nas do nastepnej lokacji a on sam udaje się do salonu. W piwnicy już nie ma szczura mędrca.
 
-7.1 łazienka: jest tu ropuszy wojownik, możesz z nim zawalczyć (sam cie nie zaatakuje) (ma on 30hp i halabardę która zadaje 12 obrażeń, po pokonaniu daje 15xp), możesz
+7.1 łazienka: jest tu ropuszy wojownik*, możesz z nim zawalczyć (sam cie nie zaatakuje) (ma on 30hp i halabardę która zadaje 12 obrażeń, po pokonaniu daje 15xp), możesz
 tutaj spuścić wodę w toalecie
 albo nabrać wody do pojemnika z kranu(jeżeli masz pojemnik). Po spuszczeniu wody słyszysz dziwne odgłosy w piwnicy(otwiera się tam nowa ścieżka).
 
@@ -57,20 +63,27 @@ i pojawiają się lochy. Przeciwnicy w lochach są zależni od tego która stron
 misje ropouch w lochach są szczury. Lochy mają 3 etapy łatwy średni i ciężki. Każdy etap daje dodatkowe przedmioty i xp.
 Strona pomocy szczurą: w lochu znajduje się Ropuszy wojownik* taki jak w łazience (poziom łatwy), potem jest Buczek Afrykański* (rodzaj wielkiej żaby),
 Zadziornica włochata*(ciężki).
-Strona płazów: ogromny szczur*(poziom łatwy), Szczury Kolczakowate* w liczbie 2(poziom średni)
+Strona płazów: ogromny szczur*(poziom łatwy), Szczury Kolczakowate* w liczbie 2(poziom średni), Królowa Golca Piaskowego* (poziom cięzki)
+
+8.3 3 deska jest zdobyta poprzez znalezienie jej w jednej z lokacji (przedsionek, po zapelniu światła albo przy schodach na drugie piętro
+50/50 gdzie pojawi się deska, jest ona tam od poczatku gry).
 
 przeciwnicy*
 
 Bojowe szczury- w salonie maja 5hp i 2ataku, 4xp daje kazdy i zęby wsciekłego szczura po pokonaniu 3 w salonie
 czarodziej- ma 50pkt życia i atakuje za 10 kulą ognia, po pokonaniu daje kapelusz oraz 30xp. Kapelusz zmniejsza otrzymywane obrażenia o 1 z każdego źródła.    
-Ropuszy wojownik- 30hp i halabardę która zadaje 12 obrażeń, po pokonaniu daje 15xp
+Ropuszy wojownik- 30hp i halabardę która zadaje 12 obrażeń, po pokonaniu daje 15xp oraz Pękniętą Halabardę
 Szczurzy generał-150pkt zdrowia, 2 obrażeń i 40% na nałożenie śmiertelnej trucizny, po pokonaniu 50xp- wypluwa deskę i butelkę oraz\
 sprawia że atakuja cię elitarne wściekłe szczury* w liczbie 3
 Elitarne wściekłe szczury- mają 20pkt zdrowia 1 ataku i 100% na nałożenie śmiertelnej trucizny, dają po 4xp
 Buczek Afrykański- ma 100hp i 4 ataku oraz połyka* cię co 3 ataki, daje deskę po pokoniu oraz 40xp i język Buczka*
 Zadziornica Włochata(boss)- 120hp, podwójny atak 2x8 obrażeń oraz przy każdym ataku 20% na nałożenie krwawienia. Po pokonaniu daje 60xp oraz pazury zadziornicy*
 ogromny szczur- 40hp i 3 ataku, daje 10xp
-Szczur Kolczakowaty- 50hp i 2 ataku, kolczatka*, po pokonaniu daje 20xp i po pokaniu dwoch daje deskę.
+Szczur Kolczakowaty- 50hp i 2 ataku, kolczatka*, po pokonaniu daje 20xp i po pokaniu dwoch daje deskę oraz futro z kolcami*.
+Królowa Golca Piaskowego- 250hp i 4 ataku, co 2 ataki zasypuje się ziemią na 1 turę co daje jej -4 obrażeń otrzymanych w tej turze, po pokonaniu daje 60xp oraz 
+zapasy królowej Golca*.
+Sokół-  300hp i 12pkt ataku, sokół ma 50% szans na trafienie gracza bo cięzko mu się lata po strychu. Po pokonaniu daje 100xp oraz pióro i pazury sokoła.
+Po pokonaniu go możesz zwiedzić strych
 
 Przedmioty*
 
@@ -80,7 +93,14 @@ Klejący kij(kij + język Buczka)- zmniejsza atak przeciwnika o 2 i daje +4 atak
 Kapelusz- zmniejsza wszystkie otrzymywane obrażenia o 1 (zmniejsza każda instancje dmg o 1)
 Pazury zadziornicy- +6 ataku i 20% na nałożenie krwawienia*.(można połączyć z językiem buczka)
 żabi flagrum(pazury zadziornicy + język buczka)- +4 ataku i 100% na nałożenie krwawienia*
-
+futro z kolcami- daje ci efekt kolczatki*
+zapasy królowej Golca- można połączyć z Kapeluszem
+Kapelusz obfitości(Kapelusz + zapasy królowej Golca)- przywraca 3hp co rundę podczas walki i ma szansę na zwiększenie maks hp gracza o 1 co rundę (20% szans)
+Pęknięta Halabarda- daje +4 ataku, ale niszczy się po 5 walkach (można połączyc dwie)
+Halabarda(połączenie dwóch Pękniętych Halabard)- +6 do ataku
+Dragon Head(Halabardy + Pióra oraz pazurów sokoła)- +12 ataku
+Szybki żabi flagrum(żabi flagrum + pióra sokoła)- +8 ataku i 100% na nałożenie krwawienia*
+Klejąca dzida(Klejący kij + pazury sokoła)- zmniejsza atak przeciwnika o 4 i daje +6 ataku
 
 efekty*
 
