@@ -29,6 +29,32 @@ const getDefaultGameObj = (): GameData => {
 	};
 };
 
+async function selectSave(): Promise<GameData> {
+	const saveDir="save_games";
+	await mkdir(saveDir, {recursive: true});
+	const files=await readdir(saveDir);
+	const saves=files.filter((file)=> file.endsWith(".json"));
+	if(saves.length===0){
+		console.log("Brak dostepnych zapisow gry");
+		return getDefaultGameObj();
+	}
+	const selectedSave = await select({
+				message: "Wybierz zapis gry:",
+				options: saves.map((file) => ({
+					value: file,
+					label: file.replace(".json", ""),
+				})),
+			});
+			if(isCancel(selectedSave)){
+				return getDefaultGameObj();
+			}
+			const savePath=path.join(saveDir, selectedSave);
+			const spaceContent = await readFile(savePath, "utf-8");
+			const gameData: GameData=JSON.parse(spaceContent);
+			return gameData;
+	
+}
+
 export default async function menu(): Promise<GameData> {
 	const optionSelected = await select({
 		message: "Witaj w grze ",
@@ -43,29 +69,7 @@ export default async function menu(): Promise<GameData> {
 		case "start":
 			return getDefaultGameObj();
 		case "select save":
-			const saveDir = "save_games";
-			await mkdir(saveDir, { recursive: true });
-			const files = await readdir(saveDir);
-			const saves = files.filter((file) => file.endsWith(".json"));
-			if (saves.length === 0) {
-				console.log("Brak dostepnych zapisow gry");
-				return getDefaultGameObj();
-			}
-			const selectedSave = await select({
-				message: "Wybierz zapis gry:",
-				options: saves.map((file) => ({
-					value: file,
-					label: file.replace(".json", ""),
-				})),
-			});
-			if (isCancel(selectedSave)) {
-				return getDefaultGameObj();
-			}
-			const savePath = path.join(saveDir, selectedSave);
-			const saceContent = await readFile(savePath, "utf-8");
-			const gameData: GameData = JSON.parse(saceContent);
-			return gameData;
-
+			return await selectSave();
 		case "exit":
 		default:
 			return { ...getDefaultGameObj(), exit: true };
