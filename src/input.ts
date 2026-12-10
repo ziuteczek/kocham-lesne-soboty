@@ -1,13 +1,15 @@
 import { isCancel, select } from "@clack/prompts";
-import { charactersData,  mapData } from "./assets.data.js";
+import { charactersData, mapData } from "./assets.data.js";
+import { NetworkResources } from "node:inspector/promises";
 
 export default async function input(gameObj: GameData) {
 	const { paths, characters } = gameObj.locale;
 
-	characters.map(
-		(characterName) =>
-			charactersData[characterName],
+	// Getting data of characters from current location
+	const presentCharacetrs = characters.map(
+		(characterName) => charactersData[characterName],
 	);
+	
 
 	const optionSelected = await select<InputSelect>({
 		message: "Wybierz opcje",
