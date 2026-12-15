@@ -2,11 +2,11 @@
 	"test1": {
 		"name": "test1",
 		"paths": ["test2"],
-		"characters": []
+		"characters": ["character 1"]
 	},
 	"test2": {
 		"name": "test2",
 		"paths": ["test1"],
-		"characters": ["Character 1"]
+		"characters": ["character 1"]
 	}
 }

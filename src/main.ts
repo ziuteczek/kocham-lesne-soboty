@@ -1,5 +1,5 @@
 import display from "./display.js";
-import input from "./input.js";
+import input from "./input/input.js";
 import menu from "./menu.js";
 import update from "./update.js";
 
