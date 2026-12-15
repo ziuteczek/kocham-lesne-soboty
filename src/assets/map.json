@@ -1,12 +1,14 @@
 {
-	"test1": {
+	"test_1": {
+		"id": "test_1",
 		"name": "test1",
-		"paths": ["test2"],
-		"characters": ["character 1"]
+		"paths": ["test_2"],
+		"characters": ["character_1"]
 	},
-	"test2": {
+	"test_2": {
+		"id": "test_2",
 		"name": "test2",
-		"paths": ["test1"],
-		"characters": ["character 1"]
+		"paths": ["test_1"],
+		"characters": ["character_1"]
 	}
 }

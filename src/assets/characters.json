@@ -1,9 +1,10 @@
 {
-	"character1": {
+	"character_1": {
+		"id": "character_1",
 		"name": "character 1",
 		"health": 100,
 		"attack": 10,
-		"fightable": true,
+		"fightable": false,
 		"talkable": true
 	}
 }
