@@ -9,50 +9,43 @@ export type menuData =
 			path: string;
 			data: GameData;
 	  };
-import { mapData } from "./assets.data.js";
 
 const START_LOCALE_NAME = "test1";
 
 const getDefaultGameObj = (): GameData => {
-	const startLocale = mapData[START_LOCALE_NAME];
-
-	if (!startLocale) {
-		throw new Error(`Start locale not found.`);
-	}
-
 	return {
-		state: "walk",
+		state: "WALK",
 		exit: false,
 		actionHistory: [],
-		locale: startLocale,
+		locale: START_LOCALE_NAME,
 		inputHistory: [],
+		character: null,
 	};
 };
 
 async function selectSave(): Promise<GameData> {
-	const saveDir="save_games";
-	await mkdir(saveDir, {recursive: true});
-	const files=await readdir(saveDir);
-	const saves=files.filter((file)=> file.endsWith(".json"));
-	if(saves.length===0){
+	const saveDir = "save_games";
+	await mkdir(saveDir, { recursive: true });
+	const files = await readdir(saveDir);
+	const saves = files.filter((file) => file.endsWith(".json"));
+	if (saves.length === 0) {
 		console.log("Brak dostepnych zapisow gry");
 		return getDefaultGameObj();
 	}
 	const selectedSave = await select({
-				message: "Wybierz zapis gry:",
-				options: saves.map((file) => ({
-					value: file,
-					label: file.replace(".json", ""),
-				})),
-			});
-			if(isCancel(selectedSave)){
-				return getDefaultGameObj();
-			}
-			const savePath=path.join(saveDir, selectedSave);
-			const spaceContent = await readFile(savePath, "utf-8");
-			const gameData: GameData=JSON.parse(spaceContent);
-			return gameData;
-	
+		message: "Wybierz zapis gry:",
+		options: saves.map((file) => ({
+			value: file,
+			label: file.replace(".json", ""),
+		})),
+	});
+	if (isCancel(selectedSave)) {
+		return getDefaultGameObj();
+	}
+	const savePath = path.join(saveDir, selectedSave);
+	const spaceContent = await readFile(savePath, "utf-8");
+	const gameData: GameData = JSON.parse(spaceContent);
+	return gameData;
 }
 
 export default async function menu(): Promise<GameData> {

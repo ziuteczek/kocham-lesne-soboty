@@ -9,18 +9,19 @@ export default async function update(gameObj: GameData) {
 		return;
 	}
 
-	const { type, locale } = inputHistoryRecord;
+	const { type } = inputHistoryRecord;
 
 	switch (type) {
 		case "GO":
 			// NAPRAWIC TO GOWNO
+			const { locale } = inputHistoryRecord;
 			const locateToGo = mapData[locale];
 
 			if (!locateToGo) {
 				throw new Error(`Undefined location: ${locale}`);
 			}
 
-			gameObj.locale = locateToGo;
+			gameObj.locale = locateToGo.name;
 			outro();
 			break;
 	}
