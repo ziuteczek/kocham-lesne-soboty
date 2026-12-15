@@ -1,5 +1,5 @@
 import { outro } from "@clack/prompts";
-import mapData from "./assets/map.json" with { type: "json" };
+import { mapData } from "./assets.data.js";
 
 export default async function update(gameObj: GameData) {
 	const inputHistory = gameObj.inputHistory;
@@ -9,13 +9,19 @@ export default async function update(gameObj: GameData) {
 		return;
 	}
 
-	const { type, locale } = inputHistoryRecord;
+	const { type } = inputHistoryRecord;
 
 	switch (type) {
 		case "GO":
 			// NAPRAWIC TO GOWNO
-			const locateToGo = mapData[locale as keyof typeof mapData];
-			gameObj.locale = locateToGo;
+			const { locale } = inputHistoryRecord;
+			const locateToGo = mapData[locale];
+
+			if (!locateToGo) {
+				throw new Error(`Undefined location: ${locale}`);
+			}
+
+			gameObj.locale = locateToGo.name;
 			outro();
 			break;
 	}
