@@ -7,6 +7,6 @@
 	"test2": {
 		"name": "test2",
 		"paths": ["test1"],
-		"characters": []
+		"characters": ["Character 1"]
 	}
 }
