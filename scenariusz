@@ -1,6 +1,6 @@
 Walka jest turowa i zawsze zaczyna ten kto inicjuje walkę. nagrody są po walce (xp i nagrody). Są walki w których gracz umiera i nie pojawia się z powrotem w tym samym
 podejściu a są walki gdzie gracz pojawia się pokój wcześniej (quicksave, zazwyczaj przed trudną walką). Mechanika ekwipunku: gracz posiada plecak na przedmioty i może
-niektóre przedmioty łaczyć ze sobą, np. kij można połączyć z paroma przedmiotami. 
+niektóre przedmioty łaczyć ze sobą, np. kij można połączyć z paroma przedmiotami. Z każdą lokacją można przeszukać ale nie zawsze to coś robi.
 Poziomy: do poziomu potrzeba 20xp i dodaje to graczowi +5maks hp i +1 ataku oraz leczy go do pełna
 Gracz zaczyna z pustym plecakiem, pozmiomem 1 i ma 25hp i 3 ataku
 
@@ -34,6 +34,13 @@ drugie piętro:
 
 10. Idziesz po schodach na drugie piętro, wchodzisz przez stare drewniane drzwi na strych, widzisz tam Sokoła* który spogląda do wnętrza domu przez dziurę w dachu, 
 możesz podjąć się walki z Sokołem* aby mieć możliwość zwiedzenia strychu.
+11. Zwiedzasz strych i znajdujesz tam klucz do drzwi.
+
+Wyjście z domu:
+
+12. Idziesz na parter do drzwi frontowych, gdzie możesz odblokować drzwi kluczem.
+13. Przed wyjściem staje przed tobą (zależnie od wybranej strony płazy/gryzonie) para Fioletowych Żab*/ Grzywak Afrykański*.
+14. Pokonujesz przeciwnika przed tobą i wydostajesz się z domu.
 
 
 
@@ -48,8 +55,8 @@ Szczur mędrzec musi wytlumaczyć ci co sie tu dzieje (Filip to twoja działka i
 szczurem mędrcem i wybiliśmy szczury z salonu, przez co sam daje nam 20xp i przepuszcza nas do nastepnej lokacji a on sam udaje się do salonu. W piwnicy już nie ma szczura mędrca.
 
 7.1 łazienka: jest tu ropuszy wojownik*, możesz z nim zawalczyć (sam cie nie zaatakuje) (ma on 30hp i halabardę która zadaje 12 obrażeń, po pokonaniu daje 15xp), możesz
-tutaj spuścić wodę w toalecie
-albo nabrać wody do pojemnika z kranu(jeżeli masz pojemnik). Po spuszczeniu wody słyszysz dziwne odgłosy w piwnicy(otwiera się tam nowa ścieżka).
+tutaj spuścić wodę w toaleciealbo nabrać wody do pojemnika z kranu(jeżeli masz pojemnik). 
+Po spuszczeniu wody słyszysz dziwne odgłosy w piwnicy(otwiera się tam nowa ścieżka).
 
 7.2 Pokój gościnny: wchodzisz do pokoju i czujesz na sobie spojrzenia z każdej strony, To SZCZURY! nie atakują cię, czekają na rozkaz wielkiego szczura siedzącego na środku pokoju
 to Szczurzy generał, jest 5 razy wiekszy niz normalny szczur a jego ataki nakładają śmiertelną truciznę (*śmiertelna trucizna), Szczurzy generał*(150pkt zdrowia, 2 obrażeń i 40% na nałożenie śmiertelnej trucizny
@@ -71,19 +78,37 @@ Strona płazów: ogromny szczur*(poziom łatwy), Szczury Kolczakowate* w liczbie
 przeciwnicy*
 
 Bojowe szczury- w salonie maja 5hp i 2ataku, 4xp daje kazdy i zęby wsciekłego szczura po pokonaniu 3 w salonie
-czarodziej- ma 50pkt życia i atakuje za 10 kulą ognia, po pokonaniu daje kapelusz oraz 30xp. Kapelusz zmniejsza otrzymywane obrażenia o 1 z każdego źródła.    
+Ropuszy czarodziej- ma 50pkt życia i atakuje za 10 kulą ognia, po pokonaniu daje kapelusz oraz 30xp. Kapelusz zmniejsza otrzymywane obrażenia o 1 z każdego źródła.    
 Ropuszy wojownik- 30hp i halabardę która zadaje 12 obrażeń, po pokonaniu daje 15xp oraz Pękniętą Halabardę
-Szczurzy generał-150pkt zdrowia, 2 obrażeń i 40% na nałożenie śmiertelnej trucizny, po pokonaniu 50xp- wypluwa deskę i butelkę oraz\
+Szczurzy generał-150pkt zdrowia, 2 obrażeń i 40% na nałożenie śmiertelnej trucizny, po pokonaniu 50xp- wypluwa deskę i butelkę* oraz
 sprawia że atakuja cię elitarne wściekłe szczury* w liczbie 3
 Elitarne wściekłe szczury- mają 20pkt zdrowia 1 ataku i 100% na nałożenie śmiertelnej trucizny, dają po 4xp
 Buczek Afrykański- ma 100hp i 4 ataku oraz połyka* cię co 3 ataki, daje deskę po pokoniu oraz 40xp i język Buczka*
 Zadziornica Włochata(boss)- 120hp, podwójny atak 2x8 obrażeń oraz przy każdym ataku 20% na nałożenie krwawienia. Po pokonaniu daje 60xp oraz pazury zadziornicy*
-ogromny szczur- 40hp i 3 ataku, daje 10xp
+ogromny szczur- 40hp i 3 ataku, daje 10xp oraz ogromny ogon szczura*
 Szczur Kolczakowaty- 50hp i 2 ataku, kolczatka*, po pokonaniu daje 20xp i po pokaniu dwoch daje deskę oraz futro z kolcami*.
 Królowa Golca Piaskowego- 250hp i 4 ataku, co 2 ataki zasypuje się ziemią na 1 turę co daje jej -4 obrażeń otrzymanych w tej turze, po pokonaniu daje 60xp oraz 
 zapasy królowej Golca*.
 Sokół-  300hp i 12pkt ataku, sokół ma 50% szans na trafienie gracza bo cięzko mu się lata po strychu. Po pokonaniu daje 100xp oraz pióro i pazury sokoła.
 Po pokonaniu go możesz zwiedzić strych
+Fioletowe żaby- przeciwnik to dwóch przeciwników Fioletowa żaba* i mała Fioletowa żaba*, atakują na raz i najpierw trzeba zbić Fioletową żabę i potem dopiero można
+zadawać obrażenia małej Fioletowej żabie
+Fioletowa żaba- 1000hp i 5 ataku, nakłada śmiertelną truciznę* oraz połyka* cię co 3 tury
+mała Fioletowa żaba- 200hp i 3 ataku, ma 50% szans na nałożenie krwawienia, gdy jest bez Fioletowej żaby* na polu walki to leczy się za 50% zadanych obrażeń
+Grzywak Afrykański- 750hp i 7 ataku, kolczatka*, gdy spadnie poniżej 50% zdrowia zamienia się w Wściekłego Grzywaka Afrykańskiego*
+Wściekły Grzywak Afrykański- 400hp i podwójny atak 2x7, 40% szans na nałożenie krwawienia*, kolczatka*.
+
+Lokacje*
+Piwnica- gdy  ją przeszukasz i nie bedzie tu szczura mędrca znajdujesz ziemię*
+Przedsionek- można przeszukać tylko gdy zapalisz światło 50% na pojawienie się tu deski
+Hol- gdy przeszukasz po pokonaniu Lochów daje 
+Salon- po przeszuakniu gdy nie ma w nim przeciwników daje poszwę od poduszki*
+Pokój gościnny- gdy przeszukasz, znajdujesz nawóz* i nasionko*
+Balkon- po przeszukaniu daje deskę jeżeli się tam pojawiła
+Lochy- po przeszukaniu Lochów bez przeciwników daje wodę z lochu*
+Strych- po przeszuakniu daje klucz do drzwi wejściowych 
+
+
 
 Przedmioty*
 
@@ -95,18 +120,35 @@ Pazury zadziornicy- +6 ataku i 20% na nałożenie krwawienia*.(można połączy�
 żabi flagrum(pazury zadziornicy + język buczka)- +4 ataku i 100% na nałożenie krwawienia*
 futro z kolcami- daje ci efekt kolczatki*
 zapasy królowej Golca- można połączyć z Kapeluszem
-Kapelusz obfitości(Kapelusz + zapasy królowej Golca)- przywraca 3hp co rundę podczas walki i ma szansę na zwiększenie maks hp gracza o 1 co rundę (20% szans)
+Kapelusz obfitości(Kapelusz + zapasy królowej Golca)- przywraca 3hp co rundę podczas walki i ma szansę na zwiększenie maks hp gracza o 1 co rundę (40% szans)
 Pęknięta Halabarda- daje +4 ataku, ale niszczy się po 5 walkach (można połączyc dwie)
 Halabarda(połączenie dwóch Pękniętych Halabard)- +6 do ataku
-Dragon Head(Halabardy + Pióra oraz pazurów sokoła)- +12 ataku
+Dragon Head(Halabarda + Pióra oraz pazury sokoła)- +12 ataku
 Szybki żabi flagrum(żabi flagrum + pióra sokoła)- +8 ataku i 100% na nałożenie krwawienia*
 Klejąca dzida(Klejący kij + pazury sokoła)- zmniejsza atak przeciwnika o 4 i daje +6 ataku
+Butelka- można ją rozbić aby zdobyć szkło*, albo napełnić wodą*
+ulepszone futro z kolcami(futro z kolcami + szkło)- otrzymujesz 1 mniej obrażeń i masz efekt krwawej kolczatki*
+Butelka z wodą- można ją połączyć z innymi przedmiotami
+Kiełek(ziemia + butelka z wodą + nasionko)- daje 1 ataku i leczy cię o 1 co dwie tury (jest to pancerz)
+Sadzonka(Kiełek + nawóz)- daje 2 ataku i leczy cię o 1 co turę (jest to pancerz)
+Czerwona Roślina(Sadzonka + 4 walki z przeciwnikami)- daje 5 ataku i leczy 1 co turę (jest to pancerz)
+Zielona Roślina(Sadzonka + woda z lochu)- daje 2 ataku i leczy cię 5hp co rundę (jest to pancerz)
+Poszwa od poduszki- zabiera ci 1 ataku i daje +10 maks hp gdy wyposażona (pancerz)
+Wiatrak na krety (butelka + kij)- daje +3 ataku i ma 20% na ogłuszenie*
+Wiatrak na krety+ (Wiatrak na krety + woda z lochu)- daje +3 ataku i ma 20% na ogłuszenie* oraz 20% na nałożenie trucizny*
+Slungshot(poszwa od poduszki + szkło)- +6 ataku i 30% na nałożenie krwawienia*, możesz atakować raz na 2 tury
+ogromny ogon szczura- +3 ataku
+szczurzy bicz(ogromny ogon szczura + butelka z woda)- +4 ataku i 20% na nałożenie krwawienia*
+kańczug(szczurzy bicz + woda z lochu)- +5 ataku i 30% na nałożenie śmiertelnej trucizny*
+korbacz(kańczug + pazury sokoła + halabarda)- +10 ataku i 30% na nałożenie śmiertelnej trucizny* i 20% na nałożenie ogłuszenia*
+
 
 efekty*
 
 trucizna- zadaje 2 obrażeń co runde aż do końca walki, nie stackuje się
-śmiertelna trucizna- zadaje 5 obrażeń co runde aż do końca walki, nie stackuje się
+śmiertelna trucizna- zadaje 5 obrażeń co runde aż do końca walki, nie stackuje się (zadaje obrażenia nawet podczas połknięcia)
 połknięcie- skipuje twoją turę i zadaje ilośc obrażeń do ataku danego przeciwnika
 krwawienie- zadaje 10% zaokrąglone w dół aktualnego zdrowia gracza. Minimalnie zadaje 1.
-kolczatka- zadaje atakującemu 20% zadawanych mu obrażen od broni, zaokrąglane w dół (efekty się nie liczą)
-
+kolczatka- zadaje atakującemu 20% otrzymywanych obrażeń od ataku, zaokrąglane w dół (efekty się nie liczą)
+krwawa kolczatka- zadaje atakującemu 25% otrzymywanych obrażeń od ataku(zaokrąglane w dół (efekty się nie liczą)) i ma 15% na nałożenie krwawienia*
+ogłuszenie- zabiera rundę przeciwnika
