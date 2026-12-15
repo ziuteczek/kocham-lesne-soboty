@@ -20,7 +20,17 @@ interface InputSelectInteract {
 	character: string;
 }
 
-type InputSelect = InputSelectGo | InputSelectFight | InputSelectTalk | InputSelectInteract;
+type InputSelect =
+	| InputSelectGo
+	| InputSelectFight
+	| InputSelectTalk
+	| InputSelectInteract;
+
+type InputSelectObject =
+	| { value: InputSelectGo; label: string }
+	| { value: InputSelectFight; label: string }
+	| { value: InputSelectTalk; label: string }
+	| { value: InputSelectInteract; label: string };
 
 type Character = {
 	name: string;
